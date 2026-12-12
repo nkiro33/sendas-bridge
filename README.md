@@ -10,6 +10,7 @@ Get it for [Edge](https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjho
 - [Cost of every option for sending as your domain from Gmail](https://nkiro33.github.io/sendas-bridge/cost/)
 - [Reply from your Cloudflare Email Routing address in Gmail](https://nkiro33.github.io/sendas-bridge/cloudflare-email-routing-reply-from-gmail/)
 - [Provider setup guides](https://nkiro33.github.io/sendas-bridge/guides/): Resend, Brevo, SMTP2GO, Mailjet, Mailgun, Postmark, SendGrid, Amazon SES, Cloudflare Email Sending, Anypost, ImprovMX
+- Registrar email forwarding + Gmail: [Namecheap](https://nkiro33.github.io/sendas-bridge/guides/namecheap-email-forwarding-gmail/), [Porkbun](https://nkiro33.github.io/sendas-bridge/guides/porkbun-email-forwarding-gmail/), [GoDaddy](https://nkiro33.github.io/sendas-bridge/guides/godaddy-email-forwarding-gmail/), [Squarespace Domains](https://nkiro33.github.io/sendas-bridge/guides/squarespace-domains-email-forwarding-gmail/)
 
 [Support](https://nkiro33.github.io/sendas-bridge/support/) · [Privacy](https://nkiro33.github.io/sendas-bridge/privacy/)
 

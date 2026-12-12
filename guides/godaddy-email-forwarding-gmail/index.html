@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoDaddy email forwarding + Gmail: replying from your domain after &quot;Send mail as&quot; ends</title>
+<meta name="description" content="GoDaddy Email Forwarding keeps delivering to Gmail, but Gmail drops &quot;Send mail as&quot; in January 2027. What breaks, your options, and how to keep replying as you@yourdomain.com from Gmail.">
+<link rel="canonical" href="https://nkiro33.github.io/sendas-bridge/guides/godaddy-email-forwarding-gmail/">
+<link rel="icon" type="image/png" href="../../assets/icon48.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GoDaddy email forwarding + Gmail: replying from your domain after &quot;Send mail as&quot; ends">
+<meta property="og:description" content="GoDaddy Email Forwarding keeps delivering to Gmail, but Gmail drops &quot;Send mail as&quot; in January 2027. What breaks, your options, and how to keep replying as you@yourdomain.com from Gmail.">
+<meta property="og:url" content="https://nkiro33.github.io/sendas-bridge/guides/godaddy-email-forwarding-gmail/">
+<meta property="og:image" content="https://nkiro33.github.io/sendas-bridge/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does GoDaddy email forwarding to Gmail keep working after January 2027?","acceptedAnswer":{"@type":"Answer","text":"Yes. Google says forwarding from another provider into Gmail is independent of the \"Send as\" feature and keeps working. Only sending as your GoDaddy address from Gmail's built-in \"Send mail as\" is removed."}},{"@type":"Question","name":"Can I still reply from my GoDaddy domain address in Gmail?","acceptedAnswer":{"@type":"Answer","text":"Not with Gmail's built-in \"Send mail as\" after January 2027. You can use Google Workspace, GoDaddy's paid mailbox, a desktop mail app with an SMTP server, or a browser extension such as SendAs Bridge that sends through your own email provider's API (Edge and Firefox on a computer)."}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="../../"><img src="../../assets/icon48.png" alt="" width="30" height="30">SendAs Bridge</a>
+  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Gmail change</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
+</div></header>
+<div class="wrap"><article>
+<h1>GoDaddy email forwarding and Gmail after “Send mail as” ends</h1>
+<p class="meta">Updated December 2026 · Facts checked against GoDaddy, Google and the email providers' own pages, linked below</p>
+<p>A common setup: GoDaddy Email Forwarding sends you@yourdomain.com to your Gmail, and Gmail's <i>Settings → Accounts → Send mail as</i> lets you reply as that address through an SMTP server. Google is removing that second part for addresses it doesn't host in January 2027 (<a href="https://support.google.com/mail/answer/17101213">Google Help</a>). This page covers what keeps working, what stops, the honest options, and the steps to keep replying from Gmail.</p>
+<div class="toc"><b>On this page:</b> <a href="#works">What keeps working</a> · <a href="#breaks">What stops in January 2027</a> · <a href="#options">Your options</a> · <a href="#steps">Step by step with Brevo</a> · <a href="#other">Other free providers</a> · <a href="#sources">Sources</a></div>
+
+<h2 id="works">What keeps working: forwarding into Gmail</h2>
+<p>GoDaddy Email Forwarding is its own product, separate from Professional Email and Microsoft 365. You manage forwards in the <i>Email &amp; Office Dashboard → Forwards</i> (<a href="https://www.godaddy.com/en/help/create-edit-or-delete-forwards-with-email-forwarding-42254">GoDaddy: Create, edit or delete forwards</a>). GoDaddy says forwarding credits that came bundled with domain purchases can no longer be used, while forwarding credits you already own still work (<a href="https://www.godaddy.com/en/help/email-forwarding-is-moving-to-the-email-office-dashboard-42216">GoDaddy: Email Forwarding is moving to the Email &amp; Office Dashboard</a>). If your forwards are running today, Gmail's change does not touch them.</p>
+<p>A forward only receives. To answer from your domain, most people paired it with Gmail's <i>Send mail as</i> and an outside SMTP server.</p>
+<p>Google's help page says forwarding from another provider into Gmail is independent of “Send as”, so your mail keeps arriving in Gmail after January 2027.</p>
+
+<h2 id="breaks">What stops in January 2027: replying as you@yourdomain.com</h2>
+<ul>
+  <li><b>January 2027:</b> Gmail removes “Send as” for third-party addresses on the web and in the Gmail mobile apps, together with Gmailify and POP fetching (“Check mail from other accounts”).</li>
+  <li><b>Until then:</b> Gmail shows notices and may restrict new “Send mail as” setups, so adding your address again may already fail.</li>
+  <li><b>Not affected:</b> “Send as” for other Gmail addresses and Google Workspace aliases, IMAP and POP access to Gmail from other mail apps, and mail already in your inbox.</li>
+</ul>
+<p>Your GoDaddy address counts as third-party because Google doesn't host it. Replies you write in Gmail will go out from your @gmail.com address unless you change how you send.</p>
+
+<h2 id="options">Your options</h2>
+<table>
+<tr><th>Option</th><th>Cost</th><th>Stay in Gmail?</th></tr>
+<tr><td><b>Google Workspace</b> for your domain. You point your MX records at Google, which replaces GoDaddy forwarding.</td><td>From $7 per user per month on an annual plan (<a href="https://workspace.google.com/pricing">Google, checked Dec 2026</a>)</td><td>Yes, as a new Google account for the domain</td></tr>
+<tr><td><b>GoDaddy Professional Email or Microsoft 365 from GoDaddy</b></td><td>Paid per mailbox. We could not confirm a current price: GoDaddy's pricing differs by country and between the first year and renewal. See <a href="https://www.godaddy.com/email">GoDaddy's email page</a>.</td><td>No: read and send in GoDaddy's webmail, Outlook or a mail app.</td></tr>
+<tr><td><b>A desktop mail app</b> such as Thunderbird: read your Gmail over IMAP and send as your domain through an SMTP server. Forwarding gives you no SMTP server of its own, so you still need one, for example a free Brevo or SMTP2GO account.</td><td>Free app, free SMTP plan</td><td>Partly: read in Gmail, reply from the app</td></tr>
+<tr><td><b>An email provider's API + SendAs Bridge.</b> Keep GoDaddy forwarding, add a few DNS records for the provider, and send from Gmail's compose window.</td><td>SendAs Bridge is free for one address, Pro is $19 once. Brevo, SMTP2GO and Resend have free plans.</td><td>Yes, same inbox, in Edge or Firefox on a computer</td></tr>
+</table>
+<p class="small muted">SendAs Bridge does not work in the Gmail mobile apps, and it is not on the Chrome Web Store yet. Google says the Gmail mobile apps can still add other IMAP accounts, but forwarding gives you no mailbox to add; for that you need a real mailbox (Workspace or a paid one). Google's page also warns about tools that ask for your password or Google tokens. SendAs Bridge asks for neither: it uses an API key from your own email provider, stored in your browser, and has no servers in between.</p>
+
+<h2 id="steps">Step by step: keep replying from Gmail with Brevo and SendAs Bridge</h2>
+<p>Brevo's free plan sends 300 emails a day (<a href="https://help.brevo.com/hc/en-us/articles/208580669">Brevo</a>), which covers personal and small-business replies. Its domain records are TXT and CNAME only, with no MX and no root SPF record, so they sit next to GoDaddy forwarding without changing it.</p>
+
+<h3>1. Add your domain in Brevo</h3>
+<ol>
+  <li>Create a free account at <a href="https://www.brevo.com/">brevo.com</a>. Brevo may ask new accounts to complete their profile before transactional email is enabled.</li>
+  <li>Open <i>Senders, Domains &amp; Dedicated IPs → Domains → Add a domain</i> and enter yourdomain.com. Brevo shows the records to add (<a href="https://help.brevo.com/hc/en-us/articles/12163873383186">Brevo: Authenticate your domain</a>). If it offers to add them for you through your DNS host, that works too; otherwise keep the page open and continue below.</li>
+</ol>
+
+<h3>2. Add the records at GoDaddy</h3>
+<p>Sign in to your GoDaddy <i>Domain Portfolio</i>, select the domain, open the <b>DNS</b> tab and click <b>Add New Record</b> for each record below (<a href="https://www.godaddy.com/en/help/add-a-txt-record-19232">GoDaddy: Add a TXT record</a>, <a href="https://www.godaddy.com/en/help/add-a-cname-record-19236">Add a CNAME record</a>).</p>
+<table>
+<tr><th>Type</th><th>Host / Name</th><th>Value</th></tr>
+<tr><td>TXT</td><td><code>@</code></td><td>The <code>brevo-code:…</code> value Brevo shows (proves you own the domain)</td></tr>
+<tr><td>CNAME</td><td><code>brevo1._domainkey</code></td><td>The first DKIM target Brevo shows</td></tr>
+<tr><td>CNAME</td><td><code>brevo2._domainkey</code></td><td>The second DKIM target Brevo shows</td></tr>
+<tr><td>TXT</td><td><code>_dmarc</code></td><td>The DMARC value Brevo shows. Only if your domain has no DMARC record yet: a domain can have only one.</td></tr>
+</table>
+<p class="small muted">GoDaddy's Name field takes <code>@</code> for the domain itself and only the prefix (for example <code>brevo1._domainkey</code>) for anything else. Do not type your domain name in it. If Brevo shows a single DKIM TXT record instead of two CNAME records, add that one instead. Copy every value from Brevo: they are unique to your account.</p>
+<div class="callout"><b>Leave your MX records and SPF record as they are.</b> Your forwarding depends on the MX records. Brevo needs only TXT and CNAME records and no SPF record on your root domain. If you already have an SPF record (GoDaddy's own email uses <code>include:secureserver.net</code>), do not add a second one: a domain can have only one (<a href="https://godaddy.com/help/change-an-spf-record-19219">GoDaddy: Edit an SPF record</a>). If your domain uses nameservers somewhere else (Cloudflare, for example), add the records there instead.</div>
+
+<h3>3. Authenticate and create an API key</h3>
+<ol>
+  <li>Back in Brevo, click <b>Authenticate</b>. DNS changes can take from a few minutes to 48 hours to show up.</li>
+  <li>Open <i>SMTP &amp; API → API Keys → Generate a new API key</i> and copy the key (it starts with <code>xkeysib-</code>).</li>
+</ol>
+
+<h3>4. Connect SendAs Bridge</h3>
+<ol>
+  <li>Install SendAs Bridge <a href="https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjhomgmnoekfgjnlplgonjlm">for Edge</a> or <a href="https://addons.mozilla.org/firefox/addon/sendas-bridge/">for Firefox</a>. The setup page opens automatically.</li>
+  <li>Choose <b>Brevo</b>, paste the API key and click <b>Connect</b>. Allow SendAs Bridge to reach Brevo's API when your browser asks.</li>
+  <li>Add your address (you@yourdomain.com) and your name.</li>
+  <li>Run the <b>domain check</b>. It reads your SPF, DKIM, DMARC and MX records and says what to fix, including a merged record if it finds two SPF records.</li>
+  <li><b>Send yourself a test</b> and open it in Gmail. SendAs Bridge shows Gmail's SPF, DKIM and DMARC verdict.</li>
+</ol>
+
+<h3>5. Reply from Gmail</h3>
+<p>Open a message that came in through GoDaddy forwarding and click Reply. SendAs Bridge picks your domain address in the new <b>From</b> row because that is the address the mail was sent to. Click Send: the reply goes out through Brevo, keeps the conversation threaded, and a copy is Bcc'd to your Gmail so it appears in the thread.</p>
+<p class="small muted">Brevo's API cannot embed pictures inline, so images you paste into a reply arrive as attachments. <a href="../brevo/">More on Brevo with SendAs Bridge</a>.</p>
+
+
+<h2 id="other">Other free providers</h2>
+<ul>
+  <li><b><a href="../smtp2go/">SMTP2GO</a></b>: 1,000 emails a month, 200 a day on the free plan (<a href="https://support.smtp2go.com/hc/en-gb/articles/223087947">SMTP2GO</a>). You add three CNAME records it shows; SMTP2GO says there is no need to change your existing SPF record (<a href="https://support.smtp2go.com/hc/en-gb/articles/28543815517209-SPF-DKIM-and-DMARC-Overview">SMTP2GO</a>). Like Brevo, it needs no MX record.</li>
+  <li><b><a href="../resend/">Resend</a></b>: 3,000 emails a month, 100 a day on the free plan (<a href="https://resend.com/pricing">Resend</a>). Resend works on GoDaddy too, and its <b>Auto Configure</b> button can add the records for you through Domain Connect. Its MX and SPF records go on <code>send.yourdomain.com</code>, so they do not touch your root forwarding records (<a href="https://resend.com/docs/guides/dns/godaddy">Resend: GoDaddy DNS guide</a>).</li>
+</ul>
+<p class="small muted">SendGrid ended its free plan in 2025, so it is only worth using if you already pay for it.</p>
+
+<div class="ctas"><a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjhomgmnoekfgjnlplgonjlm">Add to Edge</a><a class="btn" href="https://addons.mozilla.org/firefox/addon/sendas-bridge/">Add to Firefox</a></div><p class="small muted cta-note">Free for one address. Not on the Chrome Web Store yet.</p>
+
+<h2 id="sources">Sources</h2>
+<ul class="small">
+<li><a href="https://support.google.com/mail/answer/17101213">Google Help: Learn about changes to third-party email account support in Gmail</a></li>
+<li><a href="https://workspace.google.com/pricing">Google Workspace pricing</a></li>
+<li><a href="https://help.brevo.com/hc/en-us/articles/12163873383186">Brevo: Authenticate your domain (Brevo code, DKIM, DMARC)</a></li>
+<li><a href="https://help.brevo.com/hc/en-us/articles/208580669">Brevo: Limits of the Free plan</a></li>
+<li><a href="https://support.smtp2go.com/hc/en-gb/articles/223087947">SMTP2GO: Free plan limits</a></li>
+<li><a href="https://support.smtp2go.com/hc/en-gb/articles/28543815517209-SPF-DKIM-and-DMARC-Overview">SMTP2GO: SPF, DKIM and DMARC overview</a></li>
+<li><a href="https://resend.com/pricing">Resend pricing</a></li>
+<li><a href="https://www.godaddy.com/en/help/create-edit-or-delete-forwards-with-email-forwarding-42254">GoDaddy: Create, edit or delete forwards with Email Forwarding</a></li>
+<li><a href="https://www.godaddy.com/en/help/email-forwarding-is-moving-to-the-email-office-dashboard-42216">GoDaddy: Email Forwarding is moving to the Email &amp; Office Dashboard</a></li>
+<li><a href="https://www.godaddy.com/en/help/add-a-txt-record-19232">GoDaddy: Add a TXT record</a></li>
+<li><a href="https://www.godaddy.com/en/help/add-a-cname-record-19236">GoDaddy: Add a CNAME record</a></li>
+<li><a href="https://godaddy.com/help/change-an-spf-record-19219">GoDaddy: Edit an SPF record</a></li>
+<li><a href="https://resend.com/docs/guides/dns/godaddy">Resend: GoDaddy DNS guide</a></li>
+</ul>
+<p class="small muted">Other forwarding guides: <a href="../namecheap-email-forwarding-gmail/">Namecheap</a> · <a href="../porkbun-email-forwarding-gmail/">Porkbun</a> · <a href="../squarespace-domains-email-forwarding-gmail/">Squarespace Domains</a> · <a href="../improvmx/">ImprovMX</a> · <a href="../../cloudflare-email-routing-reply-from-gmail/">Cloudflare Email Routing</a></p>
+</article></div>
+<footer class="site"><div class="wrap">
+  <a href="../../">Home</a><a href="../../guides/">Guides</a><a href="../../cost/">Cost comparison</a><a href="../../privacy/">Privacy</a><a href="../../support/">Support</a>
+  <p>SendAs Bridge is an independent browser extension by Cedar Labs. It is not affiliated with or endorsed by Google. Gmail is a trademark of Google LLC.</p>
+</div></footer>
+</body>
+</html>
