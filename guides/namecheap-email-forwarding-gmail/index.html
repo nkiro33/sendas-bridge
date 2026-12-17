@@ -48,7 +48,7 @@
 <tr><td><b>A desktop mail app</b> such as Thunderbird: read your Gmail over IMAP and send as your domain through an SMTP server. Forwarding gives you no SMTP server of its own, so you still need one, for example a free Brevo or SMTP2GO account.</td><td>Free app, free SMTP plan</td><td>Partly: read in Gmail, reply from the app</td></tr>
 <tr><td><b>An email provider's API + SendAs Bridge.</b> Keep Namecheap forwarding, add a few DNS records for the provider, and send from Gmail's compose window.</td><td>SendAs Bridge is free for one address, Pro is $19 once. Brevo, SMTP2GO and Resend have free plans.</td><td>Yes, same inbox, in Edge or Firefox on a computer</td></tr>
 </table>
-<p class="small muted">SendAs Bridge does not work in the Gmail mobile apps, and it is not on the Chrome Web Store yet. Google says the Gmail mobile apps can still add other IMAP accounts, but forwarding gives you no mailbox to add; for that you need a real mailbox (Workspace or a paid one). Google's page also warns about tools that ask for your password or Google tokens. SendAs Bridge asks for neither: it uses an API key from your own email provider, stored in your browser, and has no servers in between.</p>
+<p class="small muted">SendAs Bridge does not work in the Gmail mobile apps. Google says the Gmail mobile apps can still add other IMAP accounts, but forwarding gives you no mailbox to add; for that you need a real mailbox (Workspace or a paid one). Google's page also warns about tools that ask for your password or Google tokens. SendAs Bridge asks for neither: it uses an API key from your own email provider, stored in your browser, and has no servers in between.</p>
 
 <h2 id="steps">Step by step: keep replying from Gmail with Brevo and SendAs Bridge</h2>
 <p>Brevo's free plan sends 300 emails a day (<a href="https://help.brevo.com/hc/en-us/articles/208580669">Brevo</a>), which covers personal and small-business replies. Its domain records are TXT and CNAME only, with no MX and no root SPF record, so they sit next to Namecheap forwarding without changing it.</p>
@@ -79,7 +79,7 @@
 
 <h3>4. Connect SendAs Bridge</h3>
 <ol>
-  <li>Install SendAs Bridge <a href="https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjhomgmnoekfgjnlplgonjlm">for Edge</a> or <a href="https://addons.mozilla.org/firefox/addon/sendas-bridge/">for Firefox</a>. The setup page opens automatically.</li>
+  <li>Install SendAs Bridge for <a href="https://chromewebstore.google.com/detail/jjmfkleehkndmnegmcpgapjmjbphknnj">Chrome</a>, <a href="https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjhomgmnoekfgjnlplgonjlm">Edge</a> or <a href="https://addons.mozilla.org/firefox/addon/sendas-bridge/">Firefox</a>. The setup page opens automatically.</li>
   <li>Choose <b>Brevo</b>, paste the API key and click <b>Connect</b>. Allow SendAs Bridge to reach Brevo's API when your browser asks.</li>
   <li>Add your address (you@yourdomain.com) and your name.</li>
   <li>Run the <b>domain check</b>. It reads your SPF, DKIM, DMARC and MX records and says what to fix, including a merged record if it finds two SPF records.</li>
@@ -98,7 +98,7 @@
 </ul>
 <p class="small muted">SendGrid ended its free plan in 2025, so it is only worth using if you already pay for it.</p>
 
-<div class="ctas"><a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjhomgmnoekfgjnlplgonjlm">Add to Edge</a><a class="btn" href="https://addons.mozilla.org/firefox/addon/sendas-bridge/">Add to Firefox</a></div><p class="small muted cta-note">Free for one address. Not on the Chrome Web Store yet.</p>
+<div class="ctas"><a class="btn" href="https://chromewebstore.google.com/detail/jjmfkleehkndmnegmcpgapjmjbphknnj">Add to Chrome</a><a class="btn alt" href="https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjhomgmnoekfgjnlplgonjlm">Add to Edge</a><a class="btn alt" href="https://addons.mozilla.org/firefox/addon/sendas-bridge/">Add to Firefox</a></div><p class="small muted cta-note">Free for one address. Works in Chrome, Edge and Firefox on a computer.</p>
 
 <h2 id="sources">Sources</h2>
 <ul class="small">
