@@ -46,7 +46,7 @@
 <tr><td><b>Google Workspace</b> for your domain. You point your MX records at Google, which replaces Squarespace Domains forwarding.</td><td>From $7 per user per month on an annual plan (<a href="https://workspace.google.com/pricing">Google, checked Dec 2026</a>)</td><td>Yes, as a new Google account for the domain</td></tr>
 <tr><td><b>Google Workspace through Squarespace</b></td><td>Squarespace has no mailbox of its own; it sells Google Workspace as a partner (<a href="https://domains.squarespace.com/google-domains">Squarespace</a>). See the Google Workspace row for Google's price.</td><td>Yes, as a Workspace account. Its MX records replace Squarespace forwarding.</td></tr>
 <tr><td><b>A desktop mail app</b> such as Thunderbird: read your Gmail over IMAP and send as your domain through an SMTP server. Forwarding gives you no SMTP server of its own, so you still need one, for example a free Brevo or SMTP2GO account.</td><td>Free app, free SMTP plan</td><td>Partly: read in Gmail, reply from the app</td></tr>
-<tr><td><b>An email provider's API + SendAs Bridge.</b> Keep Squarespace Domains forwarding, add a few DNS records for the provider, and send from Gmail's compose window.</td><td>SendAs Bridge is free for one address, Pro is $19 once. Brevo, SMTP2GO and Resend have free plans.</td><td>Yes, same inbox, in Edge or Firefox on a computer</td></tr>
+<tr><td><b>An email provider's API + SendAs Bridge.</b> Keep Squarespace Domains forwarding, add a few DNS records for the provider, and send from Gmail's compose window.</td><td>SendAs Bridge is free for 30 emails a month from one address; Pro is $29 once. Brevo, SMTP2GO and Resend have free plans.</td><td>Yes, same inbox, in Edge or Firefox on a computer</td></tr>
 </table>
 <p class="small muted">SendAs Bridge does not work in the Gmail mobile apps. Google says the Gmail mobile apps can still add other IMAP accounts, but forwarding gives you no mailbox to add; for that you need a real mailbox (Workspace or a paid one). Google's page also warns about tools that ask for your password or Google tokens. SendAs Bridge asks for neither: it uses an API key from your own email provider, stored in your browser, and has no servers in between.</p>
 
@@ -89,7 +89,7 @@
 <h3>5. Reply from Gmail</h3>
 <p>Open a message that came in through Squarespace Domains forwarding and click Reply. SendAs Bridge picks your domain address in the new <b>From</b> row because that is the address the mail was sent to. Click Send: the reply goes out through Brevo, keeps the conversation threaded, and a copy is Bcc'd to your Gmail so it appears in the thread.</p>
 <p class="small muted">Brevo's API cannot embed pictures inline, so images you paste into a reply arrive as attachments. <a href="../brevo/">More on Brevo with SendAs Bridge</a>.</p>
-<p>One more thing for Squarespace: its forwarding supports a catch-all, so mail to any address at your domain reaches Gmail. SendAs Bridge Pro can reply from whichever address the mail was sent to; the free version sends from one address.</p>
+<p>One more thing for Squarespace: its forwarding supports a catch-all, so mail to any address at your domain reaches Gmail. SendAs Bridge Pro can reply from whichever address the mail was sent to; the free version sends from one address, 30 emails a month.</p>
 
 <h2 id="other">Other free providers</h2>
 <ul>
@@ -98,7 +98,7 @@
 </ul>
 <p class="small muted">SendGrid ended its free plan in 2025, so it is only worth using if you already pay for it.</p>
 
-<div class="ctas"><a class="btn" href="https://chromewebstore.google.com/detail/jjmfkleehkndmnegmcpgapjmjbphknnj">Add to Chrome</a><a class="btn alt" href="https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjhomgmnoekfgjnlplgonjlm">Add to Edge</a><a class="btn alt" href="https://addons.mozilla.org/firefox/addon/sendas-bridge/">Add to Firefox</a></div><p class="small muted cta-note">Free for one address. Works in Chrome, Edge and Firefox on a computer.</p>
+<div class="ctas"><a class="btn" href="https://chromewebstore.google.com/detail/jjmfkleehkndmnegmcpgapjmjbphknnj">Add to Chrome</a><a class="btn alt" href="https://microsoftedge.microsoft.com/addons/detail/hfemmpjpbjhomgmnoekfgjnlplgonjlm">Add to Edge</a><a class="btn alt" href="https://addons.mozilla.org/firefox/addon/sendas-bridge/">Add to Firefox</a></div><p class="small muted cta-note">Free for 30 emails a month. Works in Chrome, Edge and Firefox on a computer.</p>
 
 <h2 id="sources">Sources</h2>
 <ul class="small">
