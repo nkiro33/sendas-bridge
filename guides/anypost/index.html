@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Send from your own domain in Gmail with Anypost (setup guide)</title>
-<meta name="description" content="Step-by-step: use Anypost to keep sending as you@yourdomain.com from Gmail after &quot;Send mail as&quot; ends. 3,000 emails a month free while in evaluation (to your own domains only), then from $0.10 per 1,000. About 15 minutes, plus approval.">
+<meta name="description" content="Step-by-step: use Anypost to send as you@yourdomain.com from Gmail with an API key. 3,000 emails a month free while in evaluation (to your own domains only), then from $0.10 per 1,000. About 15 minutes, plus approval.">
 <link rel="canonical" href="https://nkiro33.github.io/sendas-bridge/guides/anypost/">
 <link rel="icon" type="image/png" href="../../assets/icon48.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Send from your own domain in Gmail with Anypost (setup guide)">
-<meta property="og:description" content="Step-by-step: use Anypost to keep sending as you@yourdomain.com from Gmail after &quot;Send mail as&quot; ends. 3,000 emails a month free while in evaluation (to your own domains only), then from $0.10 per 1,000. About 15 minutes, plus approval.">
+<meta property="og:description" content="Step-by-step: use Anypost to send as you@yourdomain.com from Gmail with an API key. 3,000 emails a month free while in evaluation (to your own domains only), then from $0.10 per 1,000. About 15 minutes, plus approval.">
 <meta property="og:url" content="https://nkiro33.github.io/sendas-bridge/guides/anypost/">
 <meta property="og:image" content="https://nkiro33.github.io/sendas-bridge/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,12 +19,12 @@
 <body>
 <header class="site"><div class="wrap">
   <a class="logo" href="../../"><img src="../../assets/icon48.png" alt="" width="30" height="30">SendAs Bridge</a>
-  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Gmail change</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
+  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Do I need it?</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
 </div></header>
 <div class="wrap"><article>
 <h1>Send from your own domain in Gmail with Anypost</h1>
 <p class="meta">Setup guide · about 15 minutes, plus approval · 3,000 emails a month free while in evaluation (to your own domains only), then from $0.10 per 1,000</p>
-<p>Gmail is ending “Send mail as” for addresses it doesn't host (<a href="https://support.google.com/mail/answer/17101213">Google Help</a>). With Anypost and SendAs Bridge you keep writing in Gmail, and your email is sent from you@yourdomain.com through your own Anypost account.</p>
+<p>With Anypost and SendAs Bridge you write in Gmail as usual, and your email is sent from you@yourdomain.com through your own Anypost account, using an API key. Gmail's built-in “Send mail as” is the other way to do this, with an SMTP login (<a href="../../gmail-send-as-stopped-working/#compare">compare</a>).</p>
 <p>Vetted sending network. New accounts need a short approval before mailing other people.</p>
 <h2>1. Set up Anypost</h2>
 <ol><li>Create an account at anypost.com.</li><li>In the dashboard, add your domain (for example yourdomain.com) and publish the CNAME records it shows: one for verification and two for DKIM. Anypost handles SPF and DKIM behind them. Verify the domain.</li><li>Create an API key. &quot;Send only&quot; is enough. Copy the secret when it is shown (it starts with ap_); Anypost shows it only once.</li><li>To send to people outside your own domain, fill in the short application from the banner in the dashboard. Anypost usually replies within one business day.</li></ol>

@@ -3,54 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Squarespace Domains (ex-Google Domains) email forwarding + Gmail after &quot;Send mail as&quot; ends</title>
-<meta name="description" content="Moved from Google Domains to Squarespace? Its email forwarding keeps delivering to Gmail, but Gmail drops &quot;Send mail as&quot; in January 2027. How to keep replying as you@yourdomain.com from Gmail.">
+<title>Squarespace Domains (ex-Google Domains) email forwarding + Gmail: how to reply from your domain</title>
+<meta name="description" content="Moved from Google Domains to Squarespace? Its email forwarding delivers to Gmail but cannot send. How to reply as you@yourdomain.com, with Gmail's own &quot;Send mail as&quot; or an API key.">
 <link rel="canonical" href="https://nkiro33.github.io/sendas-bridge/guides/squarespace-domains-email-forwarding-gmail/">
 <link rel="icon" type="image/png" href="../../assets/icon48.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Squarespace Domains (ex-Google Domains) email forwarding + Gmail after &quot;Send mail as&quot; ends">
-<meta property="og:description" content="Moved from Google Domains to Squarespace? Its email forwarding keeps delivering to Gmail, but Gmail drops &quot;Send mail as&quot; in January 2027. How to keep replying as you@yourdomain.com from Gmail.">
+<meta property="og:title" content="Squarespace Domains (ex-Google Domains) email forwarding + Gmail: how to reply from your domain">
+<meta property="og:description" content="Moved from Google Domains to Squarespace? Its email forwarding delivers to Gmail but cannot send. How to reply as you@yourdomain.com, with Gmail's own &quot;Send mail as&quot; or an API key.">
 <meta property="og:url" content="https://nkiro33.github.io/sendas-bridge/guides/squarespace-domains-email-forwarding-gmail/">
 <meta property="og:image" content="https://nkiro33.github.io/sendas-bridge/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../assets/site.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Squarespace Domains email forwarding to Gmail keep working after January 2027?","acceptedAnswer":{"@type":"Answer","text":"Yes. Google says forwarding from another provider into Gmail is independent of the \"Send as\" feature and keeps working. Only sending as your Squarespace Domains address from Gmail's built-in \"Send mail as\" is removed."}},{"@type":"Question","name":"Can I still reply from my Squarespace Domains domain address in Gmail?","acceptedAnswer":{"@type":"Answer","text":"Not with Gmail's built-in \"Send mail as\" after January 2027. You can use Google Workspace, a desktop mail app with an SMTP server, or a browser extension such as SendAs Bridge that sends through your own email provider's API (Edge and Firefox on a computer)."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Squarespace Domains email forwarding to Gmail keep working in 2027?","acceptedAnswer":{"@type":"Answer","text":"Yes. Gmail ends Gmailify and POP import on the web in January 2027, not forwarding. Google lists automatic forwarding to Gmail as one of its recommended options."}},{"@type":"Question","name":"Can I reply from my Squarespace Domains domain address in Gmail?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use Gmail's own \"Send mail as\" with an SMTP server from an email provider (Google confirmed in December 2026 that it is staying), or a browser extension such as SendAs Bridge, which sends through your email provider's API on a computer."}}]}</script>
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="logo" href="../../"><img src="../../assets/icon48.png" alt="" width="30" height="30">SendAs Bridge</a>
-  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Gmail change</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
+  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Do I need it?</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
 </div></header>
 <div class="wrap"><article>
-<h1>Squarespace Domains email forwarding and Gmail after “Send mail as” ends</h1>
+<h1>Squarespace Domains email forwarding and Gmail: how to reply from your domain</h1>
 <p class="meta">Updated December 2026 · Facts checked against Squarespace Domains, Google and the email providers' own pages, linked below</p>
-<p>A common setup: Squarespace Domains (the new home of Google Domains) forwards you@yourdomain.com to your Gmail, and Gmail's <i>Settings → Accounts → Send mail as</i> lets you reply as that address through an SMTP server. Google is removing that second part for addresses it doesn't host in January 2027 (<a href="https://support.google.com/mail/answer/17101213">Google Help</a>). This page covers what keeps working, what stops, the honest options, and the steps to keep replying from Gmail.</p>
-<div class="toc"><b>On this page:</b> <a href="#works">What keeps working</a> · <a href="#breaks">What stops in January 2027</a> · <a href="#options">Your options</a> · <a href="#steps">Step by step with Brevo</a> · <a href="#other">Other free providers</a> · <a href="#sources">Sources</a></div>
+<p>A common setup: Squarespace Domains (the new home of Google Domains) forwards you@yourdomain.com to your Gmail, and Gmail's <i>Settings → Accounts → Send mail as</i> lets you reply as that address through an SMTP server. Google planned to end the second part in January 2027, then confirmed in December 2026 that it is staying (<a href="https://support.google.com/mail/answer/17101213">Google Help</a>). This page covers how the forwarding works, your options for replying, and the steps for one of them: Brevo with SendAs Bridge.</p>
+<div class="toc"><b>On this page:</b> <a href="#works">How forwarding works</a> · <a href="#changes">What changes in January 2027</a> · <a href="#options">Your options</a> · <a href="#steps">Step by step with Brevo</a> · <a href="#other">Other free providers</a> · <a href="#sources">Sources</a></div>
 
-<h2 id="works">What keeps working: forwarding into Gmail</h2>
-<p>Squarespace's email forwarding is free on a Squarespace-managed domain, with up to 100 aliases per domain and a catch-all (<code>*</code>). Each alias forwards to one address. You set it up under <i>Domains → your domain → Email → Email Forwarding → Add rule</i>. When you save a rule, Squarespace adds TXT, DMARC and MX records for it in an <i>Email forwarding</i> section of your DNS settings; the forwarding runs through Mailgun, and those records stay as long as a rule exists (<a href="https://support.squarespace.com/hc/en-us/articles/19000909092237-Email-forwarding-with-a-Squarespace-domain">Squarespace: Email forwarding with a Squarespace domain</a>). Gmail's change does not touch any of this.</p>
+<h2 id="works">How forwarding into Gmail works</h2>
+<p>Squarespace's email forwarding is free on a Squarespace-managed domain, with up to 100 aliases per domain and a catch-all (<code>*</code>). Each alias forwards to one address. You set it up under <i>Domains → your domain → Email → Email Forwarding → Add rule</i>. When you save a rule, Squarespace adds TXT, DMARC and MX records for it in an <i>Email forwarding</i> section of your DNS settings; the forwarding runs through Mailgun, and those records stay as long as a rule exists (<a href="https://support.squarespace.com/hc/en-us/articles/19000909092237-Email-forwarding-with-a-Squarespace-domain">Squarespace: Email forwarding with a Squarespace domain</a>). Gmail's January 2027 changes (Gmailify and POP import) do not touch any of this.</p>
 <p>Squarespace says replies come from the address you forward to, not from your alias. That is why people coming from Google Domains paired forwarding with Gmail's <i>Send mail as</i> and an outside SMTP server.</p>
-<p>Google's help page says forwarding from another provider into Gmail is independent of “Send as”, so your mail keeps arriving in Gmail after January 2027.</p>
-
-<h2 id="breaks">What stops in January 2027: replying as you@yourdomain.com</h2>
+<h2 id="changes">What changes in Gmail in January 2027</h2>
 <ul>
-  <li><b>January 2027:</b> Gmail removes “Send as” for third-party addresses on the web and in the Gmail mobile apps, together with Gmailify and POP fetching (“Check mail from other accounts”).</li>
-  <li><b>Until then:</b> Gmail shows notices and may restrict new “Send mail as” setups, so adding your address again may already fail.</li>
-  <li><b>Not affected:</b> “Send as” for other Gmail addresses and Google Workspace aliases, IMAP and POP access to Gmail from other mail apps, and mail already in your inbox.</li>
+  <li><b>Ending:</b> Gmailify, and POP import on the web (“Check mail from other accounts”).</li>
+  <li><b>Staying:</b> forwarding into Gmail, and “Send as” for other addresses and custom domains, on the web and in the Gmail app.</li>
 </ul>
-<p>Your Squarespace Domains address counts as third-party because Google doesn't host it. Replies you write in Gmail will go out from your @gmail.com address unless you change how you send.</p>
+<p>If you already reply as your Squarespace Domains address with “Send mail as”, you don't need to change anything.</p>
 
 <h2 id="options">Your options</h2>
 <table>
 <tr><th>Option</th><th>Cost</th><th>Stay in Gmail?</th></tr>
+<tr><td><b>Gmail's own “Send mail as”</b> with an SMTP server from an email provider, for example Brevo or SMTP2GO. You enter the SMTP login in Gmail and confirm the address.</td><td>Free, with a free SMTP plan</td><td>Yes, on a computer and in the Gmail app</td></tr>
 <tr><td><b>Google Workspace</b> for your domain. You point your MX records at Google, which replaces Squarespace Domains forwarding.</td><td>From $7 per user per month on an annual plan (<a href="https://workspace.google.com/pricing">Google, checked Dec 2026</a>)</td><td>Yes, as a new Google account for the domain</td></tr>
 <tr><td><b>Google Workspace through Squarespace</b></td><td>Squarespace has no mailbox of its own; it sells Google Workspace as a partner (<a href="https://domains.squarespace.com/google-domains">Squarespace</a>). See the Google Workspace row for Google's price.</td><td>Yes, as a Workspace account. Its MX records replace Squarespace forwarding.</td></tr>
 <tr><td><b>A desktop mail app</b> such as Thunderbird: read your Gmail over IMAP and send as your domain through an SMTP server. Forwarding gives you no SMTP server of its own, so you still need one, for example a free Brevo or SMTP2GO account.</td><td>Free app, free SMTP plan</td><td>Partly: read in Gmail, reply from the app</td></tr>
-<tr><td><b>An email provider's API + SendAs Bridge.</b> Keep Squarespace Domains forwarding, add a few DNS records for the provider, and send from Gmail's compose window.</td><td>SendAs Bridge is free for 30 emails a month from one address; Pro is $3 a month, $15 a year or $29 once. Brevo, SMTP2GO and Resend have free plans.</td><td>Yes, same inbox, in Edge or Firefox on a computer</td></tr>
+<tr><td><b>An email provider's API + SendAs Bridge.</b> Keep Squarespace Domains forwarding, add a few DNS records for the provider, and send from Gmail's compose window.</td><td>SendAs Bridge is free for 30 emails a month from one address; Pro is $3 a month, $15 a year or $29 once. Brevo, SMTP2GO and Resend have free plans.</td><td>Yes, in Chrome, Edge or Firefox on a computer</td></tr>
 </table>
-<p class="small muted">SendAs Bridge does not work in the Gmail mobile apps. Google says the Gmail mobile apps can still add other IMAP accounts, but forwarding gives you no mailbox to add; for that you need a real mailbox (Workspace or a paid one). Google's page also warns about tools that ask for your password or Google tokens. SendAs Bridge asks for neither: it uses an API key from your own email provider, stored in your browser, and has no servers in between.</p>
+<p class="small muted">SendAs Bridge does not work in the Gmail mobile apps; Gmail's own “Send mail as” does. SendAs Bridge never asks for your Gmail password or Google tokens: it uses an API key from your own email provider, stored in your browser, and has no servers in between.</p>
 
-<h2 id="steps">Step by step: keep replying from Gmail with Brevo and SendAs Bridge</h2>
+<h2 id="steps">Step by step: reply from Gmail with Brevo and SendAs Bridge</h2>
 <p>Brevo's free plan sends 300 emails a day (<a href="https://help.brevo.com/hc/en-us/articles/208580669">Brevo</a>), which covers personal and small-business replies. Its domain records are TXT and CNAME only, with no MX and no root SPF record, so they sit next to Squarespace Domains forwarding without changing it.</p>
 
 <h3>1. Add your domain in Brevo</h3>

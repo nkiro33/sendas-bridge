@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ImprovMX + Gmail after &quot;Send mail as&quot; ends: how to keep replying from your domain</title>
-<meta name="description" content="ImprovMX keeps forwarding your domain to Gmail, but Gmail drops &quot;Send mail as&quot; in 2027. Keep replying as you@yourdomain.com with SendAs Bridge and a free sending provider.">
+<title>ImprovMX + Gmail: how to reply from your own domain</title>
+<meta name="description" content="ImprovMX forwards your domain to Gmail. Reply as you@yourdomain.com with Gmail's own &quot;Send mail as&quot;, or with SendAs Bridge and a free sending provider.">
 <link rel="canonical" href="https://nkiro33.github.io/sendas-bridge/guides/improvmx/">
 <link rel="icon" type="image/png" href="../../assets/icon48.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ImprovMX + Gmail after &quot;Send mail as&quot; ends: how to keep replying from your domain">
-<meta property="og:description" content="ImprovMX keeps forwarding your domain to Gmail, but Gmail drops &quot;Send mail as&quot; in 2027. Keep replying as you@yourdomain.com with SendAs Bridge and a free sending provider.">
+<meta property="og:title" content="ImprovMX + Gmail: how to reply from your own domain">
+<meta property="og:description" content="ImprovMX forwards your domain to Gmail. Reply as you@yourdomain.com with Gmail's own &quot;Send mail as&quot;, or with SendAs Bridge and a free sending provider.">
 <meta property="og:url" content="https://nkiro33.github.io/sendas-bridge/guides/improvmx/">
 <meta property="og:image" content="https://nkiro33.github.io/sendas-bridge/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,13 +19,14 @@
 <body>
 <header class="site"><div class="wrap">
   <a class="logo" href="../../"><img src="../../assets/icon48.png" alt="" width="30" height="30">SendAs Bridge</a>
-  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Gmail change</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
+  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Do I need it?</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
 </div></header>
 <div class="wrap"><article>
-<h1>Using ImprovMX with Gmail after “Send mail as” ends</h1>
-<p class="meta">Updated October 2026</p>
-<p>ImprovMX forwards you@yourdomain.com to your Gmail, and its SMTP (or another SMTP service) lets you reply through Gmail's <i>Send mail as</i>. Gmail removes <i>Send mail as</i> for non-Google addresses in January 2027 (<a href="https://support.google.com/mail/answer/17101213">Google Help</a>), so the reply half needs a new path. ImprovMX forwarding itself keeps working.</p>
-<h2>Keep ImprovMX, change how you send</h2>
+<h1>Using ImprovMX with Gmail</h1>
+<p class="meta">Updated December 2026</p>
+<p>ImprovMX forwards you@yourdomain.com to your Gmail, and its SMTP (or another SMTP service) lets you reply through Gmail's <i>Send mail as</i>. Google confirmed in December 2026 that <i>Send mail as</i> is staying (<a href="https://support.google.com/mail/answer/17101213">Google Help</a>), so if that setup works for you, nothing needs to change.</p>
+<p>SendAs Bridge is the other way to send: an API key instead of an SMTP login, a check of your domain's DNS records, and catch-all replies with Pro. <a href="../../gmail-send-as-stopped-working/#compare">Compare the two →</a></p>
+<h2>Set up SendAs Bridge with ImprovMX</h2>
 <ol>
   <li>Leave your ImprovMX aliases and MX records as they are.</li>
   <li>Choose a sending provider with an HTTP API: <a href="../resend/">Resend</a>, <a href="../brevo/">Brevo</a> or <a href="../smtp2go/">SMTP2GO</a> all have free plans. Verify your domain there.</li>

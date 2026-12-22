@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Send from your own domain in Gmail with SendGrid (setup guide)</title>
-<meta name="description" content="Step-by-step: use SendGrid to keep sending as you@yourdomain.com from Gmail after &quot;Send mail as&quot; ends. Free trial, then paid plans (Twilio SendGrid). About 15 minutes.">
+<meta name="description" content="Step-by-step: use SendGrid to send as you@yourdomain.com from Gmail with an API key. Free trial, then paid plans (Twilio SendGrid). About 15 minutes.">
 <link rel="canonical" href="https://nkiro33.github.io/sendas-bridge/guides/sendgrid/">
 <link rel="icon" type="image/png" href="../../assets/icon48.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Send from your own domain in Gmail with SendGrid (setup guide)">
-<meta property="og:description" content="Step-by-step: use SendGrid to keep sending as you@yourdomain.com from Gmail after &quot;Send mail as&quot; ends. Free trial, then paid plans (Twilio SendGrid). About 15 minutes.">
+<meta property="og:description" content="Step-by-step: use SendGrid to send as you@yourdomain.com from Gmail with an API key. Free trial, then paid plans (Twilio SendGrid). About 15 minutes.">
 <meta property="og:url" content="https://nkiro33.github.io/sendas-bridge/guides/sendgrid/">
 <meta property="og:image" content="https://nkiro33.github.io/sendas-bridge/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,12 +19,12 @@
 <body>
 <header class="site"><div class="wrap">
   <a class="logo" href="../../"><img src="../../assets/icon48.png" alt="" width="30" height="30">SendAs Bridge</a>
-  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Gmail change</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
+  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Do I need it?</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
 </div></header>
 <div class="wrap"><article>
 <h1>Send from your own domain in Gmail with SendGrid</h1>
 <p class="meta">Setup guide · about 15 minutes · Free trial, then paid plans (Twilio SendGrid)</p>
-<p>Gmail is ending “Send mail as” for addresses it doesn't host (<a href="https://support.google.com/mail/answer/17101213">Google Help</a>). With SendGrid and SendAs Bridge you keep writing in Gmail, and your email is sent from you@yourdomain.com through your own SendGrid account.</p>
+<p>With SendGrid and SendAs Bridge you write in Gmail as usual, and your email is sent from you@yourdomain.com through your own SendGrid account, using an API key. Gmail's built-in “Send mail as” is the other way to do this, with an SMTP login (<a href="../../gmail-send-as-stopped-working/#compare">compare</a>).</p>
 <p>Use it if you already have a SendGrid account.</p>
 <h2>1. Set up SendGrid</h2>
 <ol><li>Sign in to Twilio SendGrid.</li><li>Go to Settings → Sender Authentication → Authenticate Your Domain, and add the CNAME records it shows.</li><li>Go to Settings → API Keys → Create API Key. Choose Restricted Access with &quot;Mail Send&quot; on, and copy the key (it starts with SG.).</li></ol>

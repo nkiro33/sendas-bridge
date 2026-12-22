@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Send from your own domain in Gmail with Cloudflare Email Sending (setup guide)</title>
-<meta name="description" content="Step-by-step: use Cloudflare Email Sending to keep sending as you@yourdomain.com from Gmail after &quot;Send mail as&quot; ends. Needs the Workers Paid plan; 3,000 emails a month included, then $0.35 per 1,000. About 10 minutes.">
+<meta name="description" content="Step-by-step: use Cloudflare Email Sending to send as you@yourdomain.com from Gmail with an API key. Needs the Workers Paid plan; 3,000 emails a month included, then $0.35 per 1,000. About 10 minutes.">
 <link rel="canonical" href="https://nkiro33.github.io/sendas-bridge/guides/cloudflare-email-sending/">
 <link rel="icon" type="image/png" href="../../assets/icon48.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Send from your own domain in Gmail with Cloudflare Email Sending (setup guide)">
-<meta property="og:description" content="Step-by-step: use Cloudflare Email Sending to keep sending as you@yourdomain.com from Gmail after &quot;Send mail as&quot; ends. Needs the Workers Paid plan; 3,000 emails a month included, then $0.35 per 1,000. About 10 minutes.">
+<meta property="og:description" content="Step-by-step: use Cloudflare Email Sending to send as you@yourdomain.com from Gmail with an API key. Needs the Workers Paid plan; 3,000 emails a month included, then $0.35 per 1,000. About 10 minutes.">
 <meta property="og:url" content="https://nkiro33.github.io/sendas-bridge/guides/cloudflare-email-sending/">
 <meta property="og:image" content="https://nkiro33.github.io/sendas-bridge/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,12 +19,12 @@
 <body>
 <header class="site"><div class="wrap">
   <a class="logo" href="../../"><img src="../../assets/icon48.png" alt="" width="30" height="30">SendAs Bridge</a>
-  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Gmail change</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
+  <nav class="top"><a class="hide-sm" href="../../gmail-send-as-stopped-working/">Do I need it?</a><a class="hide-sm" href="../../guides/">Setup guides</a><a href="../../#pricing">Pricing</a><a href="../../#install" class="btn small">Install</a></nav>
 </div></header>
 <div class="wrap"><article>
 <h1>Send from your own domain in Gmail with Cloudflare Email Sending</h1>
 <p class="meta">Setup guide · about 10 minutes · Needs the Workers Paid plan; 3,000 emails a month included, then $0.35 per 1,000</p>
-<p>Gmail is ending “Send mail as” for addresses it doesn't host (<a href="https://support.google.com/mail/answer/17101213">Google Help</a>). With Cloudflare Email Sending and SendAs Bridge you keep writing in Gmail, and your email is sent from you@yourdomain.com through your own Cloudflare Email Sending account.</p>
+<p>With Cloudflare Email Sending and SendAs Bridge you write in Gmail as usual, and your email is sent from you@yourdomain.com through your own Cloudflare Email Sending account, using an API key. Gmail's built-in “Send mail as” is the other way to do this, with an SMTP login (<a href="../../gmail-send-as-stopped-working/#compare">compare</a>).</p>
 <p>Same place as your Cloudflare Email Routing. Public beta. 5 MB per email.</p>
 <h2>1. Set up Cloudflare Email Sending</h2>
 <ol><li>Your domain must use Cloudflare DNS, and your account needs the Workers Paid plan (3,000 emails a month included).</li><li>In the Cloudflare dashboard open Email Service → Email Sending and onboard your domain. Cloudflare adds the DNS records for you.</li><li>Copy your Account ID from the domain's Overview page.</li><li>Go to My Profile → API Tokens → Create Token, give it permission to send email (Email Sending) for your account, and copy the token.</li></ol>
